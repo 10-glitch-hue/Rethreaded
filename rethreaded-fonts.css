@@ -1,0 +1,23 @@
+/* Sloop Script font */
+@font-face {
+    font-family: 'SloopScript';
+    src: url('sloop-script-regular/Sloop Script Regular/Sloop Script Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Perandory font */
+@font-face {
+    font-family: 'Perandory';
+    src: url('personal/PERSONAL/PERANDORY/Perandory-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.sloop-script {
+    font-family: 'SloopScript', cursive;
+}
+
+.perandory {
+    font-family: 'Perandory', sans-serif;
+}
